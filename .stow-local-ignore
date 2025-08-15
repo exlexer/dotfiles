@@ -1,1 +1,4 @@
-./install.sh
+install.sh
+.git
+README.md
+.gitignore
