@@ -1,0 +1,6 @@
+font-style = Bold
+background-opacity = 0.9
+background-blur-radius = 20
+
+app-notifications = true
+desktop-notifications = true

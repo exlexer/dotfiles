@@ -1,0 +1,17 @@
+name: athletify
+root: ~/Sites/athletify/fullcourt
+
+windows:
+  - editor:
+      layout: main-vertical
+      panes:
+        - editor:
+          - $EDITOR
+        - claude:
+          - claude
+        - terminal:
+  # - services:
+  #     layout: tiled
+  #     panes:
+  #       - docker:
+  #         - docker-compose up

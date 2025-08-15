@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "macos-notify-cli -m \"Input required\" --current-tmux --sound \"Blow\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "macos-notify-cli -m \"Action complete\" --current-tmux --sound \"Blow\""
+          }
+        ]
+      }
+    ]
+  },
+  "feedbackSurveyState": {
+    "lastShownTime": 1754005628945
+  },
+  "$schema": "https://json.schemastore.org/claude-code-settings.json"
+}
